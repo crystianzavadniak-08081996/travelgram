@@ -1,0 +1,14 @@
+main{
+  display: flex;
+  flex-wrap: wrap;
+  /* o gap e para dar os espacamentos entre as imagens */
+  gap: 24px;
+  /* padding block deu os espacos em cima e em baixo */
+  padding-block: 24px;
+}
+
+main img{
+  height: 286px;
+  width: 286px;
+  object-fit: cover;
+}

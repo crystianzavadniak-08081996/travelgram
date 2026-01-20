@@ -12,7 +12,7 @@ header  .container{
 display: flex;
 gap: 32px;
 }
-/* recomendacao do chat para deixar mais bonito a imagem e nao ficar feio */
+/* recomendacao do chat para deixar mais bonito a imagem e nao ficar feio - na ultima aula o professor fez exatamente o que o Chat fez aqui, entao ta certo*/
 #profile img {
   width: 176px;
   height: 176px;
