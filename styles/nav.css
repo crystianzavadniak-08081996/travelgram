@@ -1,0 +1,29 @@
+nav{
+  display: flex;
+  /* para adicionar espaco aos elementos do nav horizontalmente usa-se o justify-content: space-between */
+  justify-content: space-between;
+  /* para alinhar os itens do nav verticalmente usa-se o align-items: center */
+  align-items: center;
+
+  line-height: 0;
+  /* para adicionar espaco de margem em cima e em baixo, usa-se padding-block: 20px */
+  padding-block: 20px;
+}
+
+nav ul{
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding-block: 8px;
+
+}
+
+nav ul li:last-child img {
+  width: 40px;
+  height: 40px;
+  /* para a imagem cobrir toda a area selecionada, usa-se object-fit: cover */
+  object-fit: cover; 
+  /* arredondamento de imagem e o border-radius: 50% */
+  border-radius: 50%;
+}

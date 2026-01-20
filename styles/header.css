@@ -1,0 +1,49 @@
+header{
+  padding-block: 32px;
+}
+
+header  .container{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#profile {
+display: flex;
+gap: 32px;
+}
+/* recomendacao do chat para deixar mais bonito a imagem e nao ficar feio */
+#profile img {
+  width: 176px;
+  height: 176px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+#profile > div {
+  max-width: 384px;
+}
+
+#profile > div h1 {
+font: var(--text-lg);
+color: var(--text-color-primary);
+margin-bottom: 8px;
+}
+
+#profile > div p {
+  font: var(--text-md);
+}
+
+#info {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 280px;
+}
+
+#info li {
+display: flex;
+align-items: center;
+gap: 8px;
+}

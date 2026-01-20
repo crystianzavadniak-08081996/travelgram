@@ -18,3 +18,30 @@
   --text-md: 14px/170% var(--font-family);
   --text-sm: 12px/170% var(--font-family);
 }
+
+body {
+  background-color: var(--background-color);
+  color: var(--text-color-secondary);
+  font: var(--text);
+}
+
+a {
+  text-decoration: none;
+  /* normalmente a cor padrao no navegador ja e definida, mas se colocamos o color: inherit; ele puxa a cor do pai, que e o Body */
+  color: inherit;
+}
+/* a:hover significa que ao passar o mouse por cima vai mudar a cor e ficar underlined */
+a:hover{
+  color: var(--brand-color);
+  text-decoration: underline;
+}
+
+.container{
+  padding-inline: 32px;
+  max-width: 1280px;
+  margin-inline: auto;
+}
+
+.bg-surface-color{
+  background-color: var(--surface-color);
+}
